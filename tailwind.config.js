@@ -1,5 +1,5 @@
 /** @type {import('tailwindcss').Config} */
-const blue = {50:'#EDF7F9',100:'#D3ECF1',200:'#A8D9E3',300:'#74C0D0',400:'#419FB5',500:'#258BA4',600:'#1E7F98',700:'#19687D',800:'#155567',900:'#0F3D4C',950:'#0A2833'}
+const blue = {50:'#EDF7F9',100:'#D3ECF1',200:'#A8D9E3',300:'#74C0D0',400:'#419FB5',500:'#2CA6A0',600:'#1D7F99',700:'#19697F',800:'#155567',900:'#0F3D4C',950:'#0A2833'}
 const yellow = {50:'#FEFBEA',100:'#FDF5CC',200:'#FBEB9E',300:'#F7DE6E',400:'#F2D24B',500:'#E4BC26',600:'#C29C14',700:'#7C620C',800:'#654F0D',900:'#4F3E0C'}
 
 module.exports = {
@@ -11,13 +11,13 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ocean: blue, seafoam: blue, mangrove: blue, sand: yellow, cream: '#F9F6EC', sunset: '#E08A1E',
+        ocean: blue, seafoam: blue, mangrove: { ...blue, 300:'#8FD0C8', 900:'#004443' }, sand: yellow, cream: '#F8F6EC', sunset: '#F2991F',
         charcoal: { DEFAULT: '#1f1f1f', soft: '#2d2d2d', muted: '#4a4a4a' },
       },
       fontFamily: {
-        serif: ['Grenze', 'Georgia', 'serif'],
-        display: ['"Grenze Gotisch"', 'Grenze', 'serif'],
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        serif: ['"Young Serif"', 'Georgia', 'serif'],
+        display: ['"Young Serif"', 'Georgia', 'serif'],
+        sans: ['Jost', 'system-ui', 'sans-serif'],
       },
       fontSize: {
         'display-2xl': ['4.5rem', { lineHeight: '1.1', letterSpacing: '-0.02em' }],

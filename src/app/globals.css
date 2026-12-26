@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;700;800&family=Grenze:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&family=Jost:wght@300;400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -25,6 +25,7 @@
 
   h1, h2, h3, h4, h5, h6 {
     @apply font-serif font-semibold leading-tight tracking-tight;
+    font-synthesis: none;
   }
 
   p {
@@ -172,14 +173,14 @@
 
   /* Krem dengan motif tanda tambah seperti poster */
   .bg-cream {
-    background-color: #F9F6EC;
+    background-color: #F8F6EC;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M16 12v8M12 16h8' stroke='%23d9d2bd' stroke-width='1'/%3E%3C/svg%3E");
   }
 
   /* Pita zigzag kuning, oranye, biru dengan garis jahitan */
   .ribbon {
     height: 64px;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 64' preserveAspectRatio='none'%3E%3Cpath fill='%23E08A1E' d='M0 4L190 22 360 6 540 24 720 2V34L540 52 360 36 190 50 0 32Z'/%3E%3Cpath fill='%23F2D24B' d='M0 14L190 30 360 14 540 32 720 12V36L540 54 360 40 190 52 0 36Z'/%3E%3Cpath fill='%231B718C' d='M0 30L190 44 360 30 540 46 720 28V50L540 62 360 50 190 62 0 50Z'/%3E%3Cpath fill='none' stroke='%23333' stroke-dasharray='8 6' d='M0 29L190 43 360 29 540 45 720 27'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 64' preserveAspectRatio='none'%3E%3Cpath fill='%23F2991F' d='M0 4L190 22 360 6 540 24 720 2V34L540 52 360 36 190 50 0 32Z'/%3E%3Cpath fill='%23F2D24B' d='M0 14L190 30 360 14 540 32 720 12V36L540 54 360 40 190 52 0 36Z'/%3E%3Cpath fill='%231D7F99' d='M0 30L190 44 360 30 540 46 720 28V50L540 62 360 50 190 62 0 50Z'/%3E%3Cpath fill='none' stroke='%23333' stroke-dasharray='8 6' d='M0 29L190 43 360 29 540 45 720 27'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
   }
 
   /* Judul berplakat miring */
