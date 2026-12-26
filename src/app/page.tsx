@@ -70,9 +70,9 @@ export default function HomePage() {
   const featuredFoods = foods.filter((f) => f.status === 'published').slice(0, 3)
 
   return (
-    <div className="overflow-x-hidden">
+    <div className="-mt-[72px] overflow-x-clip">
       {/* ─── HERO ─────────────────────────────────────────────────────────── */}
-      <section className="relative min-h-[100svh] -mt-[72px] flex items-end pb-16 md:pb-24" aria-label="Hero">
+      <section className="relative min-h-[100svh] flex items-end pb-16 md:pb-24 overflow-hidden" aria-label="Hero">
         {/* Background image */}
         <div className="absolute inset-0 z-0">
           <Image
