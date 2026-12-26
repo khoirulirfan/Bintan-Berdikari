@@ -1,4 +1,7 @@
 /** @type {import('tailwindcss').Config} */
+const blue = {50:'#EDF7F9',100:'#D3ECF1',200:'#A8D9E3',300:'#74C0D0',400:'#419FB5',500:'#258BA4',600:'#1E7F98',700:'#19687D',800:'#155567',900:'#0F3D4C',950:'#0A2833'}
+const yellow = {50:'#FEFBEA',100:'#FDF5CC',200:'#FBEB9E',300:'#F7DE6E',400:'#F2D24B',500:'#E4BC26',600:'#C29C14',700:'#7C620C',800:'#654F0D',900:'#4F3E0C'}
+
 module.exports = {
   content: [
     './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
@@ -8,61 +11,8 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ocean: {
-          50:  '#eef4fb',
-          100: '#d5e5f4',
-          200: '#a9cbe9',
-          300: '#7db1de',
-          400: '#4d91ce',
-          500: '#2a73b5',
-          600: '#1e5a92',
-          700: '#1a4a7a',
-          800: '#163d64',
-          900: '#0f2a47',
-          950: '#091a2e',
-        },
-        seafoam: {
-          50:  '#edf7f5',
-          100: '#d2ede9',
-          200: '#a4dad3',
-          300: '#73c4bb',
-          400: '#4aab9f',
-          500: '#3a9487',
-          600: '#2e7a6e',
-          700: '#265f57',
-          800: '#1e4a43',
-          900: '#153530',
-        },
-        mangrove: {
-          50:  '#edf6f0',
-          100: '#cfe8d6',
-          200: '#9fd1ad',
-          300: '#6fba84',
-          400: '#44a25f',
-          500: '#2d8a4b',
-          600: '#24703c',
-          700: '#1c5630',
-          800: '#143d22',
-          900: '#0c2515',
-        },
-        sand: {
-          50:  '#fefcf8',
-          100: '#fdf8ef',
-          200: '#faf0d9',
-          300: '#f5e6c8',
-          400: '#eed4a2',
-          500: '#e4bf78',
-          600: '#d4a453',
-          700: '#b8863a',
-          800: '#8f652a',
-          900: '#664a1e',
-        },
-        cream: '#faf7f2',
-        charcoal: {
-          DEFAULT: '#1f1f1f',
-          soft: '#2d2d2d',
-          muted: '#4a4a4a',
-        },
+        ocean: blue, seafoam: blue, mangrove: blue, sand: yellow, cream: '#F9F6EC',
+        charcoal: { DEFAULT: '#1f1f1f', soft: '#2d2d2d', muted: '#4a4a4a' },
       },
       fontFamily: {
         serif: ['Playfair Display', 'Georgia', 'serif'],
