@@ -11,11 +11,12 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ocean: blue, seafoam: blue, mangrove: blue, sand: yellow, cream: '#F9F6EC',
+        ocean: blue, seafoam: blue, mangrove: blue, sand: yellow, cream: '#F9F6EC', sunset: '#E08A1E',
         charcoal: { DEFAULT: '#1f1f1f', soft: '#2d2d2d', muted: '#4a4a4a' },
       },
       fontFamily: {
-        serif: ['Playfair Display', 'Georgia', 'serif'],
+        serif: ['Grenze', 'Georgia', 'serif'],
+        display: ['"Grenze Gotisch"', 'Grenze', 'serif'],
         sans: ['Inter', 'system-ui', 'sans-serif'],
       },
       fontSize: {

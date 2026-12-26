@@ -12,7 +12,6 @@ interface SectionHeadingProps {
 
 export function SectionHeading({
   id,
-  eyebrow,
   title,
   subtitle,
   align = 'left',
@@ -21,10 +20,7 @@ export function SectionHeading({
 }: SectionHeadingProps) {
   return (
     <div id={id} className={cn(align === 'center' && 'text-center', className)}>
-      {eyebrow && (
-        <p className="eyebrow mb-3">{eyebrow}</p>
-      )}
-      <h2 className={cn('heading-section text-charcoal mb-4', titleClass)}>
+      <h2 className={cn('heading-section plate mb-5', titleClass)}>
         {title}
       </h2>
       {subtitle && (

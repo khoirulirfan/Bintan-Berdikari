@@ -12,29 +12,20 @@ export function PersonCard({ person, className }: PersonCardProps) {
   return (
     <Link
       href={`/people/${person.slug}`}
-      className={cn('group block card-base card-hover overflow-hidden', className)}
+      className={cn('group block bg-sand-100 p-2 shadow-sm card-hover', className)}
     >
-      <div className="p-5 flex flex-col items-center text-center">
-        {/* Avatar */}
-        <div className="relative w-28 h-28 rounded-full overflow-hidden mb-4 ring-4 ring-sand-200 group-hover:ring-ocean-200 transition-all duration-300 bg-stone-100">
-          <Image
-            src={person.photo.src}
-            alt={person.photo.alt}
-            fill
-            className="object-cover object-top img-zoom"
-            sizes="112px"
-          />
+      <div className="relative overflow-hidden bg-charcoal" style={{ aspectRatio: '3/4' }}>
+        <Image
+          src={person.photo.src}
+          alt={person.photo.alt}
+          fill
+          className="object-cover object-top img-zoom"
+          sizes="(max-width: 768px) 50vw, 25vw"
+        />
+        <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent pt-10 pb-2 px-2 text-center">
+          <h3 className="font-serif font-bold text-sand-300 text-xl leading-tight">{person.name}</h3>
+          <p className="font-sans text-xs text-white/85">{person.occupation}</p>
         </div>
-
-        {/* Name */}
-        <h3 className="font-serif font-semibold text-charcoal text-lg leading-snug mb-1 group-hover:text-ocean-700 transition-colors">
-          {person.name}
-        </h3>
-
-        {/* Role */}
-        <p className="font-sans text-xs font-medium text-ocean-700 tracking-wide">
-          {person.occupation}
-        </p>
       </div>
     </Link>
   )

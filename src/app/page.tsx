@@ -137,6 +137,8 @@ export default function HomePage() {
         </div>
       </section>
 
+      <div className="ribbon -mt-8 relative z-10" aria-hidden="true" />
+
       {/* ─── INTRO ────────────────────────────────────────────────────────── */}
       <section className="section bg-cream" aria-labelledby="intro-heading">
         <div className="container-editorial">
