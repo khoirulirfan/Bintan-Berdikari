@@ -1,0 +1,56 @@
+import type { MapMarker } from '@/types'
+
+export const mapMarkers: MapMarker[] = [
+  {
+    id: 'marker-001',
+    name: 'Pantai Trikora',
+    category: 'beaches',
+    coordinates: { lat: 1.0742, lng: 104.7078, isPlaceholder: false },
+    shortDescription: 'Deretan pantai alami di sisi timur Bintan dengan pasir putih dan suasana lokal yang autentik.',
+    linkedSlug: 'pantai-trikora',
+    linkedType: 'destination',
+  },
+  {
+    id: 'marker-002',
+    name: 'Pulau Penyengat',
+    category: 'heritage',
+    coordinates: { lat: 0.9294, lng: 104.4761, isPlaceholder: false },
+    shortDescription: 'Pulau bersejarah bekas pusat Kerajaan Riau-Lingga, dengan Masjid Raya Sultan Riau.',
+    linkedSlug: 'pulau-penyengat',
+    linkedType: 'destination',
+  },
+  {
+    id: 'marker-003',
+    name: 'Desa Pengudang',
+    category: 'desa',
+    coordinates: { lat: 1.2178, lng: 104.4621, isPlaceholder: true },
+    shortDescription: 'Desa pesisir tradisional dengan hutan mangrove dan potensi ekowisata.',
+    linkedSlug: 'desa-pengudang',
+    linkedType: 'destination',
+  },
+  {
+    id: 'marker-004',
+    name: 'Kawasan Mangrove Pengudang',
+    category: 'ekowisata',
+    coordinates: { lat: 1.2200, lng: 104.4580, isPlaceholder: true },
+    shortDescription: 'Ekosistem mangrove yang menjadi pelindung alami pesisir Bintan.',
+    linkedSlug: 'mangrove-pengudang',
+    linkedType: 'destination',
+  },
+  {
+    id: 'marker-005',
+    name: 'Tanjungpinang Kota',
+    category: 'budaya',
+    coordinates: { lat: 0.9169, lng: 104.4571, isPlaceholder: false },
+    shortDescription: 'Ibu kota Provinsi Kepulauan Riau dengan kekayaan sejarah dan budaya Melayu.',
+  },
+  {
+    id: 'marker-006',
+    name: 'Pantai Berakit',
+    category: 'beaches',
+    coordinates: { lat: 1.2890, lng: 104.5680, isPlaceholder: true },
+    shortDescription: 'Pantai tenang di ujung utara Bintan dengan komunitas nelayan aktif.',
+    linkedSlug: 'pantai-berakit',
+    linkedType: 'destination',
+  },
+]
