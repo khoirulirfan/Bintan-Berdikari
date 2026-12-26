@@ -255,6 +255,17 @@
   to   { clip-path: inset(0 0% 0 0); }
 }
 
+/* Gelombang footer dan barisan foto berjalan */
+.wave { animation: drift linear infinite; }
+.marquee { overflow: hidden; }
+.marquee-track { display: flex; width: max-content; animation: drift 90s linear infinite; }
+.marquee:hover .marquee-track, .marquee:focus-within .marquee-track { animation-play-state: paused; }
+@keyframes drift { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .wave, .marquee-track { animation: none !important; }
+  .marquee { overflow-x: auto; }
+}
+
 /* ─── Leaflet overrides ─────────────────────────────────────────────────── */
 .leaflet-container {
   font-family: 'Inter', sans-serif;

@@ -66,7 +66,6 @@ const responsibleTravelTips = [
 export default function HomePage() {
   const featuredStories = stories.filter((s) => s.status === 'published').slice(0, 3)
   const featuredDests = destinations.filter((d) => d.status === 'published').slice(0, 3)
-  const featuredPeople = people.slice(0, 4)
   const featuredFoods = foods.filter((f) => f.status === 'published').slice(0, 3)
 
   return (
@@ -320,9 +319,14 @@ export default function HomePage() {
               Semua profil <ArrowRight size={15} />
             </Link>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
-            {featuredPeople.map((person) => (
-              <PersonCard key={person.id} person={person} />
+        </div>
+        {/* Semua anggota berjalan bergantian; daftar digandakan agar tersambung */}
+        <div className="marquee py-2">
+          <div className="marquee-track">
+            {[...people, ...people].map((person, i) => (
+              <div key={`${person.id}-${i}`} className="w-48 md:w-64 shrink-0 pr-5" aria-hidden={i >= people.length}>
+                <PersonCard person={person} />
+              </div>
             ))}
           </div>
         </div>
@@ -430,32 +434,26 @@ export default function HomePage() {
       </section>
 
       {/* ─── RESPONSIBLE TRAVEL ─────────────────────────────────────────────── */}
-      <section className="section bg-mangrove-900 text-white" aria-labelledby="responsible-heading">
-        <div className="container-editorial">
-          <div className="text-center mb-12">
-            <p className="font-sans text-xs font-semibold tracking-[0.25em] uppercase text-mangrove-300 mb-4">
-              Wisata Bertanggung Jawab
+      <section className="section bg-cream" aria-labelledby="responsible-heading">
+        <div className="container-editorial grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 id="responsible-heading" className="heading-section plate mb-6">Jaga Bintan, untuk semua</h2>
+            <p className="text-lg max-w-md">
+              Bintan adalah rumah. Ketika kamu berkunjung, kamu adalah tamu.
             </p>
-            <h2 id="responsible-heading" className="font-serif font-bold text-white mb-4"
-              style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)' }}>
-              Jaga Bintan, untuk semua
-            </h2>
-            <p className="font-sans text-white/70 max-w-xl mx-auto leading-relaxed text-base">
-              Bintan adalah rumah. Ketika kamu berkunjung, kamu adalah tamu. Berikut panduan sederhana untuk berkunjung dengan penuh hormat.
-            </p>
+            <Image src="/images/element/kapal bintan 8.png" alt="" width={420} height={420} className="w-64 md:w-96 h-auto drop-shadow-lg" />
           </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-            {responsibleTravelTips.map((tip, idx) => (
-              <div key={tip.title} className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors duration-300">
-                <span className="font-sans text-xs font-semibold tracking-widest text-sand-300 block mb-4">
-                  {String(idx + 1).padStart(2, '0')}
-                </span>
-                <h3 className="font-serif font-semibold text-white text-base mb-2">{tip.title}</h3>
-                <p className="font-sans text-white/60 text-sm leading-relaxed">{tip.desc}</p>
-              </div>
+          <ul className="bg-ocean-700 border-8 border-sand-100 shadow-lg px-6 md:px-8 divide-y divide-dashed divide-white/30">
+            {responsibleTravelTips.map((tip) => (
+              <li key={tip.title} className="flex gap-4 py-5">
+                <span className="mt-1.5 h-3 w-3 shrink-0 rotate-45 bg-sand-400" aria-hidden="true" />
+                <div>
+                  <h3 className="text-xl text-sand-300 mb-1">{tip.title}</h3>
+                  <p className="text-sm text-white/85">{tip.desc}</p>
+                </div>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 

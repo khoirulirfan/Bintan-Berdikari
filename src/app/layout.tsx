@@ -73,9 +73,6 @@ export default function RootLayout({
         <main className="flex-1 pt-[72px]">
           {children}
         </main>
-        <div className="bg-cream" aria-hidden="true">
-          <img src="/images/element/Vector%2018.png" alt="" className="block w-full h-24 object-fill" />
-        </div>
         <Footer />
       </body>
     </html>
