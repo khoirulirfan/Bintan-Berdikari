@@ -12,24 +12,6 @@ interface CategoryFilterProps {
   className?: string
 }
 
-const categoryIcons: Record<string, string> = {
-  alam: '🌿',
-  budaya: '🎭',
-  kuliner: '🍽️',
-  sejarah: '🏛️',
-  umkm: '🏪',
-  ekowisata: '🌊',
-  desa: '🏘️',
-  aktivitas: '🚤',
-  people: '👥',
-  culture: '🎭',
-  food: '🍽️',
-  nature: '🌿',
-  history: '🏛️',
-  community: '🤝',
-  'kkn-journal': '📓',
-}
-
 export function CategoryFilter({
   categories,
   selected,
@@ -46,7 +28,7 @@ export function CategoryFilter({
             key={cat}
             onClick={() => onToggle(cat)}
             className={cn(
-              'flex items-center gap-1.5 px-4 py-2 rounded-full font-sans text-sm font-medium',
+              'px-4 py-2 rounded-full font-sans text-sm font-medium',
               'transition-all duration-200 border',
               isSelected
                 ? 'bg-ocean-800 text-white border-ocean-800 shadow-sm'
@@ -54,8 +36,7 @@ export function CategoryFilter({
             )}
             aria-pressed={isSelected}
           >
-            <span>{categoryIcons[cat] || ''}</span>
-            <span>{categoryLabels[cat] || cat}</span>
+            {categoryLabels[cat] || cat}
           </button>
         )
       })}

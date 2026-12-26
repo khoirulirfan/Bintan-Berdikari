@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { Clock, MapPin, ArrowRight } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import { itineraries } from '@/data/itineraries'
 import type { Metadata } from 'next'
 
@@ -39,9 +39,9 @@ export default function ItineraryPage() {
           <p className="font-sans text-charcoal-muted text-base max-w-2xl leading-relaxed mb-4">
             Itinerari berikut adalah contoh editorial yang disusun sebagai inspirasi perjalanan — bukan paket wisata komersial. Tidak ada afiliasi dengan operator wisata apapun.
           </p>
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-sand-100 border border-sand-200">
+          <div className="inline-flex items-center px-4 py-2 rounded-full bg-sand-100 border border-sand-200">
             <span className="text-sand-700 text-xs font-sans font-medium">
-              ℹ️ Selalu verifikasi informasi terkini sebelum melakukan perjalanan.
+              Selalu verifikasi informasi terkini sebelum melakukan perjalanan.
             </span>
           </div>
         </div>
@@ -61,8 +61,8 @@ export default function ItineraryPage() {
                   sizes="(max-width: 768px) 100vw, 40vw"
                 />
                 <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-full">
-                  <span className="font-sans text-xs font-semibold text-ocean-800 flex items-center gap-1.5">
-                    <Clock size={11} /> {itin.duration}
+                  <span className="font-sans text-xs font-semibold text-ocean-800">
+                    {itin.duration}
                   </span>
                 </div>
               </div>
@@ -94,7 +94,7 @@ export default function ItineraryPage() {
                   <div className="flex flex-wrap gap-2 mb-6">
                     {itin.highlights.map((h) => (
                       <span key={h} className="px-3 py-1 rounded-full bg-ocean-50 text-ocean-700 text-xs font-sans border border-ocean-100">
-                        ✓ {h}
+                        {h}
                       </span>
                     ))}
                   </div>

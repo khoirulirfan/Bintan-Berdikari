@@ -6,7 +6,7 @@
 .site-header :focus-visible, #mobile-menu :focus-visible { outline-color: #F2D24B; }
 section[aria-label="Hero"] > div:first-child img { animation: settle 2.4s cubic-bezier(.16,1,.3,1) both; }
 @keyframes settle { from { transform: scale(1.07); } to { transform: none; } }
-section[aria-label="Hero"] .bg-gradient-to-b { background-image: linear-gradient(to bottom, rgb(10 40 51/.2), rgb(10 40 51/.15) 40%, rgb(10 40 51/.85)); }
+section[aria-label="Hero"] .bg-gradient-to-b { background-image: linear-gradient(to bottom, rgb(10 40 51/.55) 0%, rgb(10 40 51/.2) 25%, rgb(10 40 51/.15) 45%, rgb(10 40 51/.85)); }
 section[aria-label="Hero"] p.uppercase { display: none; }
 #cta-jelajahi { background: #F2D24B; color: #0A2833; }
 #cta-jelajahi svg { display: none; }

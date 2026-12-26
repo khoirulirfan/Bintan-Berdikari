@@ -33,7 +33,7 @@ export default function StoriesPage() {
             Narasi dari Bintan
           </h1>
           <p className="font-sans text-charcoal-muted text-base max-w-2xl leading-relaxed">
-            Kumpulan cerita tentang manusia, budaya, kuliner, alam, sejarah, dan komunitas Bintan — dikurasi dan ditulis oleh tim Senandung Bintan.
+            Kumpulan cerita tentang manusia, budaya, kuliner, alam, sejarah, dan komunitas Bintan — dikurasi dan ditulis oleh tim Bintan Berdikari.
           </p>
         </div>
       </section>

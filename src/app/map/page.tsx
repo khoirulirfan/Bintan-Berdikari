@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { MapPin, Info } from 'lucide-react'
+import { MapPin, X } from 'lucide-react'
 import { mapMarkers } from '@/data/map-markers'
 import { categoryLabels, categoryColors } from '@/lib/utils'
 import { cn } from '@/lib/utils'
@@ -10,16 +10,6 @@ import type { MapMarker } from '@/types'
 
 // Category filter options for map
 const MAP_CATS = ['beaches', 'budaya', 'heritage', 'ekowisata', 'kuliner', 'desa', 'umkm']
-
-const CAT_ICONS: Record<string, string> = {
-  beaches: '🏖',
-  budaya: '🎭',
-  heritage: '🏛',
-  ekowisata: '🌿',
-  kuliner: '🍽',
-  desa: '🏘',
-  umkm: '🏪',
-}
 
 export default function MapPage() {
   const [MapComponent, setMapComponent] = useState<React.ComponentType<{
@@ -57,13 +47,12 @@ export default function MapPage() {
                   key={cat}
                   onClick={() => toggle(cat)}
                   className={cn(
-                    'flex items-center gap-1.5 px-3 py-1.5 rounded-full font-sans text-xs font-medium border transition-all duration-200',
+                    'px-3.5 py-1.5 rounded-full font-sans text-xs font-medium border transition-all duration-200',
                     isSelected
                       ? 'bg-ocean-800 text-white border-ocean-800'
                       : 'bg-white text-charcoal-muted border-stone-200 hover:border-ocean-300'
                   )}
                 >
-                  <span>{CAT_ICONS[cat] || ''}</span>
                   {categoryLabels[cat] || cat}
                 </button>
               )
@@ -94,9 +83,10 @@ export default function MapPage() {
             <div className="bg-white rounded-2xl shadow-xl p-5">
               <button
                 onClick={() => setActiveMarker(null)}
-                className="absolute top-3 right-3 text-charcoal-muted/50 hover:text-charcoal text-xs"
+                className="absolute top-3 right-3 text-charcoal-muted/50 hover:text-charcoal"
+                aria-label="Tutup informasi"
               >
-                ✕
+                <X size={14} />
               </button>
               <span className={cn('category-pill mb-2', categoryColors[activeMarker.category] || 'bg-ocean-100 text-ocean-800')}>
                 {categoryLabels[activeMarker.category] || activeMarker.category}
@@ -104,20 +94,19 @@ export default function MapPage() {
               <h3 className="font-serif font-semibold text-charcoal text-lg mb-2">{activeMarker.name}</h3>
               <p className="font-sans text-sm text-charcoal-muted mb-3">{activeMarker.shortDescription}</p>
               {activeMarker.coordinates.isPlaceholder && (
-                <p className="font-sans text-xs text-sand-600 italic mb-3">📍 Koordinat perkiraan</p>
+                <p className="font-sans text-xs text-sand-600 italic mb-3">Koordinat perkiraan</p>
               )}
               {activeMarker.linkedSlug && (
                 <Link
                   href={`/${activeMarker.linkedType === 'destination' ? 'explore' : activeMarker.linkedType}/${activeMarker.linkedSlug}`}
                   className="btn-primary text-xs px-4 py-2"
                 >
-                  Baca cerita →
+                  Baca cerita
                 </Link>
               )}
             </div>
           ) : (
-            <div className="bg-white/90 backdrop-blur-sm rounded-xl p-3 flex items-center gap-2">
-              <Info size={15} className="text-ocean-600 flex-shrink-0" />
+            <div className="bg-white/90 backdrop-blur-sm rounded-xl px-4 py-3">
               <p className="font-sans text-xs text-charcoal-muted">
                 Klik pada marker untuk melihat informasi.
               </p>

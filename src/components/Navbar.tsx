@@ -21,9 +21,10 @@ export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
   const pathname = usePathname()
+  const isHome = pathname === '/'
 
   useEffect(() => {
-    const onScroll = () => setIsScrolled(window.scrollY > 8)
+    const onScroll = () => setIsScrolled(window.scrollY > 40)
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setMobileOpen(false)
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
@@ -36,6 +37,8 @@ export function Navbar() {
 
   useEffect(() => setMobileOpen(false), [pathname])
 
+  const isTransparent = isHome && !isScrolled && !mobileOpen
+
   const item = (link: { label: string; href: string }, size: string) => (
     <Link key={link.href} href={link.href} aria-current={pathname === link.href ? 'page' : undefined}
       className={cn('nav-item px-3 py-3 font-medium text-cream', size)}>
@@ -45,7 +48,12 @@ export function Navbar() {
 
   return (
     <>
-      <header className={cn('site-header fixed top-0 left-0 right-0 z-40 h-[72px] bg-ocean-900 transition-shadow', isScrolled && 'shadow-lg')}>
+      <header
+        className={cn(
+          'site-header fixed top-0 left-0 right-0 z-40 h-[72px] transition-all duration-300',
+          isTransparent ? 'bg-transparent' : 'bg-ocean-900 shadow-lg'
+        )}
+      >
         <div className="container-editorial h-full flex items-center justify-between gap-4">
           <Link href="/" className="shrink-0" aria-label="Bintan Berdikari, beranda">
             <img src="/logo-bintan-berdikari.png" alt="Bintan Berdikari" width={169} height={60} className="h-[60px] w-auto" />

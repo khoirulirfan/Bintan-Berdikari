@@ -1,18 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import {
-  Compass,
-  Heart,
-  ShieldAlert,
-  Sparkles,
-  BookOpen,
-  Users,
-  Leaf,
-  Mail,
-  ArrowRight,
-  CheckCircle2,
-  ExternalLink
-} from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
@@ -59,8 +47,7 @@ export default function AboutPage() {
       {/* Clear Independence & Disclaimer Statement */}
       <section className="bg-sand-100/70 border-b border-sand-200/80 py-8">
         <div className="container-editorial">
-          <div className="flex items-start gap-4 p-5 rounded-2xl bg-white border border-sand-200 shadow-xs">
-            <ShieldAlert size={24} className="text-sand-800 shrink-0 mt-0.5" />
+          <div className="p-5 rounded-2xl bg-white border border-sand-200 shadow-xs">
             <div className="space-y-1.5 font-sans text-xs md:text-sm text-charcoal">
               <strong className="font-semibold text-charcoal block text-base font-serif">
                 Pernyataan Status & Transparansi Platform
@@ -89,9 +76,9 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="bg-white p-7 rounded-2xl border border-stone-200/80 shadow-xs flex flex-col justify-between">
               <div>
-                <div className="w-12 h-12 rounded-xl bg-ocean-50 text-ocean-700 flex items-center justify-center mb-5">
-                  <BookOpen size={24} />
-                </div>
+                <span className="font-sans text-xs font-semibold tracking-widest uppercase text-ocean-600 block mb-3">
+                  01
+                </span>
                 <h3 className="font-serif font-bold text-charcoal text-xl mb-3">
                   Penceritaan Otentik
                 </h3>
@@ -103,9 +90,9 @@ export default function AboutPage() {
 
             <div className="bg-white p-7 rounded-2xl border border-stone-200/80 shadow-xs flex flex-col justify-between">
               <div>
-                <div className="w-12 h-12 rounded-xl bg-mangrove-50 text-mangrove-700 flex items-center justify-center mb-5">
-                  <Leaf size={24} />
-                </div>
+                <span className="font-sans text-xs font-semibold tracking-widest uppercase text-ocean-600 block mb-3">
+                  02
+                </span>
                 <h3 className="font-serif font-bold text-charcoal text-xl mb-3">
                   Ekologi & Keberlanjutan
                 </h3>
@@ -117,9 +104,9 @@ export default function AboutPage() {
 
             <div className="bg-white p-7 rounded-2xl border border-stone-200/80 shadow-xs flex flex-col justify-between">
               <div>
-                <div className="w-12 h-12 rounded-xl bg-sand-100 text-sand-800 flex items-center justify-center mb-5">
-                  <Sparkles size={24} />
-                </div>
+                <span className="font-sans text-xs font-semibold tracking-widest uppercase text-ocean-600 block mb-3">
+                  03
+                </span>
                 <h3 className="font-serif font-bold text-charcoal text-xl mb-3">
                   Dukungan untuk UMKM
                 </h3>
@@ -131,9 +118,9 @@ export default function AboutPage() {
 
             <div className="bg-white p-7 rounded-2xl border border-stone-200/80 shadow-xs flex flex-col justify-between">
               <div>
-                <div className="w-12 h-12 rounded-xl bg-seafoam-50 text-seafoam-700 flex items-center justify-center mb-5">
-                  <Users size={24} />
-                </div>
+                <span className="font-sans text-xs font-semibold tracking-widest uppercase text-ocean-600 block mb-3">
+                  04
+                </span>
                 <h3 className="font-serif font-bold text-charcoal text-xl mb-3">
                   Etika & Persetujuan
                 </h3>
@@ -175,19 +162,19 @@ export default function AboutPage() {
 
               <ul className="space-y-3 font-sans text-sm text-charcoal">
                 <li className="flex items-start gap-3">
-                  <CheckCircle2 size={18} className="text-ocean-700 shrink-0 mt-0.5" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-ocean-600 shrink-0 mt-2" />
                   <span><strong>Pelancong Nusantara:</strong> Menemukan sisi budaya Melayu, sejarah kerajaan maritim, dan kuliner autentik yang kaya rasa.</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <CheckCircle2 size={18} className="text-ocean-700 shrink-0 mt-0.5" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-ocean-600 shrink-0 mt-2" />
                   <span><strong>Wisatawan Internasional:</strong> Panduan berwawasan lokal yang menghargai keberlanjutan dan keaslian ekosistem pulau.</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <CheckCircle2 size={18} className="text-ocean-700 shrink-0 mt-0.5" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-ocean-600 shrink-0 mt-2" />
                   <span><strong>Generasi Muda & Komunitas:</strong> Ruang dialog kebudayaan untuk belajar sastra Gurindam 12, aksara Jawi, dan tradisi bahari.</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <CheckCircle2 size={18} className="text-ocean-700 shrink-0 mt-0.5" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-ocean-600 shrink-0 mt-2" />
                   <span><strong>Peneliti & Pelajar:</strong> Basis data awal mengenai pemetaan potensi kampung pesisir dan UMKM kreatif.</span>
                 </li>
               </ul>

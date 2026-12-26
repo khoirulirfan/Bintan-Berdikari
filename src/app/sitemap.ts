@@ -6,7 +6,7 @@ import { foods } from '@/data/foods'
 import { itineraries } from '@/data/itineraries'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://senandungbintan.id'
+  const baseUrl = 'https://bintanberdikari.id'
 
   const staticRoutes = [
     '',

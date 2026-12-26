@@ -1,10 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import {
-  ArrowRight, ChevronDown, Leaf, Landmark, UtensilsCrossed,
-  Users, Store, Shield, MapPin, BookOpen, Waves
-} from 'lucide-react'
+import { ArrowRight, ChevronDown, MapPin } from 'lucide-react'
 import { SectionHeading } from '@/components/SectionHeading'
 import { StoryCard } from '@/components/StoryCard'
 import { DestinationCard } from '@/components/DestinationCard'
@@ -25,50 +22,45 @@ const categories = [
     id: 'alam',
     label: 'Alam',
     desc: 'Pantai, laut, mangrove, dan ekosistem pesisir Bintan yang masih terjaga.',
-    icon: Leaf,
     href: '/explore?category=alam',
-    color: 'bg-mangrove-50 border-mangrove-200 text-mangrove-700 hover:bg-mangrove-100',
+    color: 'bg-ocean-50 border-ocean-200 text-ocean-800 hover:bg-ocean-100',
   },
   {
     id: 'budaya',
     label: 'Budaya',
     desc: 'Tradisi Melayu, seni, adat, dan warisan budaya yang hidup di Bintan.',
-    icon: Landmark,
     href: '/explore?category=budaya',
-    color: 'bg-ocean-50 border-ocean-200 text-ocean-700 hover:bg-ocean-100',
+    color: 'bg-ocean-50 border-ocean-200 text-ocean-800 hover:bg-ocean-100',
   },
   {
     id: 'kuliner',
     label: 'Kuliner',
     desc: 'Gonggong, lempah kuning, otak-otak, dan cita rasa Kepulauan Riau.',
-    icon: UtensilsCrossed,
     href: '/food',
-    color: 'bg-sand-50 border-sand-200 text-sand-700 hover:bg-sand-100',
+    color: 'bg-sand-50 border-sand-200 text-sand-800 hover:bg-sand-100',
   },
   {
     id: 'masyarakat',
     label: 'Masyarakat',
     desc: 'Nelayan, pengrajin, pedagang, dan manusia-manusia yang membentuk Bintan.',
-    icon: Users,
     href: '/people',
-    color: 'bg-seafoam-50 border-seafoam-200 text-seafoam-700 hover:bg-seafoam-100',
+    color: 'bg-ocean-50 border-ocean-200 text-ocean-800 hover:bg-ocean-100',
   },
   {
     id: 'umkm',
     label: 'UMKM',
     desc: 'Usaha lokal kecil dan menengah yang menjadi tulang punggung ekonomi Bintan.',
-    icon: Store,
     href: '/explore?category=umkm',
-    color: 'bg-sand-50 border-sand-200 text-sand-700 hover:bg-sand-100',
+    color: 'bg-sand-50 border-sand-200 text-sand-800 hover:bg-sand-100',
   },
 ]
 
 const responsibleTravelTips = [
-  { title: 'Hormati Budaya Lokal', desc: 'Pelajari adat dan tradisi setempat sebelum berkunjung. Berpakaianlah sopan di tempat ibadah dan acara adat.', icon: Landmark },
-  { title: 'Jaga Kebersihan Pantai', desc: 'Bawa pulang sampahmu. Gunakan tempat sampah yang tersedia dan hindari plastik sekali pakai.', icon: Waves },
-  { title: 'Dukung UMKM Lokal', desc: 'Belilah produk dan makanan dari pedagang lokal. Uang yang kamu keluarkan langsung membantu masyarakat setempat.', icon: Store },
-  { title: 'Hormati Komunitas', desc: 'Minta izin sebelum memotret. Hargai privasi warga dan jangan masuk ke area yang tidak diperbolehkan.', icon: Users },
-  { title: 'Lindungi Ekosistem Laut', desc: 'Jangan menyentuh atau mengambil terumbu karang. Gunakan sunscreen yang ramah laut.', icon: Shield },
+  { title: 'Hormati Budaya Lokal', desc: 'Pelajari adat dan tradisi setempat sebelum berkunjung. Berpakaianlah sopan di tempat ibadah dan acara adat.' },
+  { title: 'Jaga Kebersihan Pantai', desc: 'Bawa pulang sampahmu. Gunakan tempat sampah yang tersedia dan hindari plastik sekali pakai.' },
+  { title: 'Dukung UMKM Lokal', desc: 'Belilah produk dan makanan dari pedagang lokal. Uang yang kamu keluarkan langsung membantu masyarakat setempat.' },
+  { title: 'Hormati Komunitas', desc: 'Minta izin sebelum memotret. Hargai privasi warga dan jangan masuk ke area yang tidak diperbolehkan.' },
+  { title: 'Lindungi Ekosistem Laut', desc: 'Jangan menyentuh atau mengambil terumbu karang. Gunakan sunscreen yang ramah laut.' },
 ]
 
 export default function HomePage() {
@@ -162,7 +154,7 @@ export default function HomePage() {
                   Ada hutan mangrove yang menjadi pelindung pantai, desa-desa yang menyimpan tradisi Melayu berabad-abad, UMKM lokal yang berjuang mempertahankan cita rasa asli, dan manusia-manusia yang hidupnya terjalin dengan laut dan tanah ini.
                 </p>
                 <p className="font-medium text-charcoal">
-                  Senandung Bintan hadir untuk menceritakan mereka semua.
+                  Bintan Berdikari hadir untuk menceritakan mereka semua.
                 </p>
               </div>
               <Link href="/about" className="btn-secondary mt-8 self-start">
@@ -214,23 +206,19 @@ export default function HomePage() {
             className="mb-14"
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4" id="beyond-heading">
-            {categories.map((cat) => {
-              const Icon = cat.icon
-              return (
-                <Link
-                  key={cat.id}
-                  href={cat.href}
-                  className={`group p-6 rounded-2xl border-2 transition-all duration-300 card-hover ${cat.color}`}
-                >
-                  <div className="w-10 h-10 rounded-xl bg-white/60 flex items-center justify-center mb-4 
-                                  group-hover:scale-110 transition-transform duration-300">
-                    <Icon size={20} />
-                  </div>
-                  <h3 className="font-serif font-bold text-lg mb-2">{cat.label}</h3>
-                  <p className="font-sans text-sm leading-relaxed opacity-80">{cat.desc}</p>
-                </Link>
-              )
-            })}
+            {categories.map((cat, idx) => (
+              <Link
+                key={cat.id}
+                href={cat.href}
+                className={`group p-6 rounded-2xl border transition-all duration-300 card-hover ${cat.color}`}
+              >
+                <span className="font-sans text-xs font-semibold tracking-widest opacity-60 block mb-4">
+                  {String(idx + 1).padStart(2, '0')}
+                </span>
+                <h3 className="font-serif font-bold text-lg mb-2">{cat.label}</h3>
+                <p className="font-sans text-sm leading-relaxed opacity-80">{cat.desc}</p>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
@@ -320,8 +308,8 @@ export default function HomePage() {
           <div className="flex items-end justify-between mb-10">
             <SectionHeading
               eyebrow="Manusia Bintan"
-              title="Mengenal wajah di balik pulau ini"
-              subtitle="Setiap orang di Bintan membawa cerita. Nelayan, pengrajin, pedagang, guru adat — mereka adalah jantung Bintan yang sebenarnya."
+              title="Mengenal tim di balik Bintan Berdikari"
+              subtitle="25 anggota tim KKN-PPM UGM Periode II 2027 yang mendokumentasikan cerita, budaya, dan kehidupan masyarakat Kabupaten Bintan."
             />
             <Link href="/people" className="hidden sm:flex items-center gap-2 text-ocean-700 font-sans text-sm font-medium hover:gap-3 transition-all duration-200 flex-shrink-0 ml-8">
               Semua profil <ArrowRight size={15} />
@@ -411,7 +399,7 @@ export default function HomePage() {
                 ))}
               </div>
               <Link href="/jurnal-kkn" className="btn-primary">
-                Baca Jurnal <BookOpen size={15} />
+                Baca Jurnal <ArrowRight size={15} />
               </Link>
             </div>
 
@@ -427,7 +415,7 @@ export default function HomePage() {
                 <p className="font-serif italic text-charcoal text-sm leading-relaxed">
                   "Kami datang bukan hanya untuk belajar — tapi untuk mendengarkan."
                 </p>
-                <p className="font-sans text-xs text-charcoal-muted/60 mt-2">— Tim KKN Senandung Bintan</p>
+                <p className="font-sans text-xs text-charcoal-muted/60 mt-2">— Tim KKN Bintan Berdikari</p>
               </div>
             </div>
           </div>
@@ -451,9 +439,11 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-            {responsibleTravelTips.map((tip) => (
+            {responsibleTravelTips.map((tip, idx) => (
               <div key={tip.title} className="p-5 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors duration-300">
-                <div className="text-3xl mb-4"><tip.icon size={24} /></div>
+                <span className="font-sans text-xs font-semibold tracking-widest text-sand-300 block mb-4">
+                  {String(idx + 1).padStart(2, '0')}
+                </span>
                 <h3 className="font-serif font-semibold text-white text-base mb-2">{tip.title}</h3>
                 <p className="font-sans text-white/60 text-sm leading-relaxed">{tip.desc}</p>
               </div>
@@ -495,7 +485,7 @@ export default function HomePage() {
         </div>
         <div className="relative z-10 container-editorial text-center">
           <p className="font-sans text-xs font-semibold tracking-[0.25em] uppercase text-white/60 mb-5">
-            Senandung Bintan
+            Bintan Berdikari
           </p>
           <h2 className="font-serif font-bold text-white mb-6 text-balance"
             style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>

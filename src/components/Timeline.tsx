@@ -1,7 +1,5 @@
 import type { JournalEntry } from '@/types'
 import { cn } from '@/lib/utils'
-import { BookOpen } from 'lucide-react'
-import Link from 'next/link'
 
 interface TimelineProps {
   entries: JournalEntry[]
@@ -51,7 +49,7 @@ export function Timeline({ entries, className }: TimelineProps) {
                 {entry.excerpt}
               </p>
               {entry.location && (
-                <p className="font-sans text-xs text-charcoal-muted/50 italic">📍 {entry.location}</p>
+                <p className="font-sans text-xs text-charcoal-muted/50 italic">{entry.location}</p>
               )}
             </div>
           </div>

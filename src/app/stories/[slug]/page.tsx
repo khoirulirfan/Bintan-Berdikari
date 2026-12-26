@@ -161,7 +161,7 @@ export default function StoryDetailPage({ params }: { params: { slug: string } }
           {story.status === 'placeholder' && (
             <div className="mb-8 p-4 rounded-xl bg-sand-50 border border-sand-200">
               <p className="font-sans text-sm text-sand-700 italic">
-                ℹ️ Cerita ini sedang dalam proses dokumentasi. Konten akan diperbarui setelah pengumpulan data lapangan selesai.
+                Cerita ini sedang dalam proses dokumentasi. Konten akan diperbarui setelah pengumpulan data lapangan selesai.
               </p>
             </div>
           )}

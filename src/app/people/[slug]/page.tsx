@@ -46,7 +46,7 @@ export default function PersonDetailPage({ params }: Props) {
               <Image
                 src={safeImgSrc(person.photo.src)}
                 alt={person.photo.alt}
-                fill className="object-cover"
+                fill className="object-cover object-top"
                 sizes="(max-width: 768px) 160px, 224px"
                 priority
               />

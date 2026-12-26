@@ -1,6 +1,5 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { BookOpen, MapPin, Calendar, Users, HeartHandshake, Compass, AlertCircle, Sparkles } from 'lucide-react'
 import { journalEntries } from '@/data/journal'
 import { Timeline } from '@/components/Timeline'
 import type { Metadata } from 'next'
@@ -49,17 +48,17 @@ export default function JurnalKKNPage() {
               Jurnal Refleksi: Belajar dari Tanah dan Laut Bintan
             </h1>
             <p className="font-sans text-charcoal-muted text-base md:text-lg leading-relaxed mb-6">
-              Platform <em>Senandung Bintan</em> berakar dari program Kuliah Kerja Nyata (KKN). Halaman ini merekam perjalanan intelektual dan emosional tim — bukan sekadar arsip kegiatan, melainkan ruang refleksi jujur tentang pertemuan dengan masyarakat pesisir, perajin, pedagang, dan warisan budaya yang mereka jaga.
+              Platform <em>Bintan Berdikari</em> berakar dari program Kuliah Kerja Nyata (KKN). Halaman ini merekam perjalanan intelektual dan emosional tim — bukan sekadar arsip kegiatan, melainkan ruang refleksi jujur tentang pertemuan dengan masyarakat pesisir, perajin, pedagang, dan warisan budaya yang mereka jaga.
             </p>
             <div className="flex flex-wrap items-center gap-3">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ocean-50 border border-ocean-100 text-ocean-800 text-xs font-sans font-medium">
-                <Users size={13} /> Tim KKN Pengabdian Masyarakat
+              <div className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-ocean-50 border border-ocean-100 text-ocean-800 text-xs font-sans font-medium">
+                Tim KKN Pengabdian Masyarakat
               </div>
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand-100 border border-sand-200 text-charcoal-muted text-xs font-sans font-medium">
-                <MapPin size={13} /> Kabupaten Bintan, Kepri
+              <div className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-sand-100 border border-sand-200 text-charcoal-muted text-xs font-sans font-medium">
+                Kabupaten Bintan, Kepri
               </div>
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-sans font-medium">
-                <Sparkles size={13} /> Pendekatan Partisipatif & Etis
+              <div className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-ocean-50/70 border border-ocean-200/70 text-ocean-900 text-xs font-sans font-medium">
+                Pendekatan Partisipatif & Etis
               </div>
             </div>
           </div>
@@ -71,11 +70,11 @@ export default function JurnalKKNPage() {
         <div className="container-editorial">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white p-6 rounded-2xl border border-stone-200/80 shadow-xs">
-              <div className="w-10 h-10 rounded-xl bg-ocean-50 text-ocean-700 flex items-center justify-center mb-4">
-                <Compass size={20} />
-              </div>
+              <span className="font-sans text-xs font-semibold tracking-widest uppercase text-ocean-600 block mb-3">
+                Prinsip 01
+              </span>
               <h3 className="font-serif font-bold text-charcoal text-lg mb-2">
-                1. Observasi Berakar
+                Observasi Berakar
               </h3>
               <p className="font-sans text-xs md:text-sm text-charcoal-muted leading-relaxed">
                 Kami hadir bukan sebagai turis konsumtif, tetapi pendengar. Setiap cerita diperoleh lewat percakapan mendalam dan izin terbuka dari narasumber lokal.
@@ -83,11 +82,11 @@ export default function JurnalKKNPage() {
             </div>
 
             <div className="bg-white p-6 rounded-2xl border border-stone-200/80 shadow-xs">
-              <div className="w-10 h-10 rounded-xl bg-sand-100 text-sand-800 flex items-center justify-center mb-4">
-                <HeartHandshake size={20} />
-              </div>
+              <span className="font-sans text-xs font-semibold tracking-widest uppercase text-ocean-600 block mb-3">
+                Prinsip 02
+              </span>
               <h3 className="font-serif font-bold text-charcoal text-lg mb-2">
-                2. Menghargai Privasi & Kedaulatan
+                Menghargai Privasi & Kedaulatan
               </h3>
               <p className="font-sans text-xs md:text-sm text-charcoal-muted leading-relaxed">
                 Data personal dan profil masyarakat yang dipublikasikan telah diverifikasi. Profil yang belum melalui proses konfirmasi ditandai secara transparan.
@@ -95,11 +94,11 @@ export default function JurnalKKNPage() {
             </div>
 
             <div className="bg-white p-6 rounded-2xl border border-stone-200/80 shadow-xs">
-              <div className="w-10 h-10 rounded-xl bg-mangrove-50 text-mangrove-700 flex items-center justify-center mb-4">
-                <BookOpen size={20} />
-              </div>
+              <span className="font-sans text-xs font-semibold tracking-widest uppercase text-ocean-600 block mb-3">
+                Prinsip 03
+              </span>
               <h3 className="font-serif font-bold text-charcoal text-lg mb-2">
-                3. Dampak Berkelanjutan
+                Dampak Berkelanjutan
               </h3>
               <p className="font-sans text-xs md:text-sm text-charcoal-muted leading-relaxed">
                 Platform ini ditujukan sebagai aset publik jangka panjang untuk mengenalkan UMKM lokal, pelestarian lingkungan, dan warisan kebudayaan Melayu.
@@ -155,12 +154,12 @@ export default function JurnalKKNPage() {
                       <div className="md:col-span-7 p-6 md:p-7 flex flex-col justify-between">
                         <div>
                           <div className="flex flex-wrap items-center gap-2 mb-2.5">
-                            <span className="font-sans text-xs text-charcoal-muted font-medium flex items-center gap-1">
-                              <Calendar size={12} /> {entry.date}
+                            <span className="font-sans text-xs text-charcoal-muted font-medium">
+                              {entry.date}
                             </span>
                             {entry.location && (
-                              <span className="font-sans text-xs text-ocean-700 bg-ocean-50 px-2 py-0.5 rounded-md flex items-center gap-1">
-                                <MapPin size={11} /> {entry.location}
+                              <span className="font-sans text-xs text-ocean-700 bg-ocean-50 px-2 py-0.5 rounded-md">
+                                {entry.location}
                               </span>
                             )}
                           </div>
@@ -201,8 +200,7 @@ export default function JurnalKKNPage() {
               </div>
 
               {/* Transparent Data Note */}
-              <div className="p-6 rounded-2xl bg-amber-50/80 border border-amber-200/80 flex items-start gap-4">
-                <AlertCircle size={22} className="text-amber-700 shrink-0 mt-0.5" />
+              <div className="p-6 rounded-2xl bg-amber-50/80 border border-amber-200/80">
                 <div className="space-y-1">
                   <h4 className="font-sans font-semibold text-sm text-amber-900">
                     Transparansi Status Data KKN

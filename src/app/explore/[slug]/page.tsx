@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
-import { MapPin, ArrowLeft, Leaf, AlertTriangle, Users, Utensils, Navigation } from 'lucide-react'
+import { MapPin, ArrowLeft } from 'lucide-react'
 import { destinations } from '@/data/destinations'
 import { stories } from '@/data/stories'
 import { ImageGallery } from '@/components/ImageGallery'
@@ -90,8 +90,7 @@ export default function DestinationDetailPage({ params }: Props) {
           <div className="lg:col-span-2 space-y-10">
             {/* Status badge */}
             {dest.status === 'placeholder' && (
-              <div className="flex items-start gap-3 p-4 rounded-xl bg-sand-50 border border-sand-200">
-                <AlertTriangle size={18} className="text-sand-600 flex-shrink-0 mt-0.5" />
+              <div className="p-4 rounded-xl bg-sand-50 border border-sand-200">
                 <p className="font-sans text-sm text-sand-700">
                   <strong>Konten dalam pengembangan.</strong> Informasi detail tentang tempat ini sedang dikumpulkan selama program KKN. Konten akan diperbarui saat dokumentasi lapangan selesai.
                 </p>
@@ -131,8 +130,7 @@ export default function DestinationDetailPage({ params }: Props) {
             {/* Activities */}
             {dest.activities && dest.activities.length > 0 && (
               <div>
-                <h2 className="font-serif font-semibold text-charcoal text-xl mb-4 flex items-center gap-2">
-                  <Navigation size={18} className="text-ocean-600" />
+                <h2 className="font-serif font-semibold text-charcoal text-xl mb-4">
                   Yang bisa dilakukan di sini
                 </h2>
                 <ul className="space-y-2">
@@ -162,8 +160,7 @@ export default function DestinationDetailPage({ params }: Props) {
             {/* Community */}
             {dest.community && (
               <div>
-                <h2 className="font-serif font-semibold text-charcoal text-xl mb-3 flex items-center gap-2">
-                  <Users size={18} className="text-ocean-600" />
+                <h2 className="font-serif font-semibold text-charcoal text-xl mb-3">
                   Koneksi Komunitas
                 </h2>
                 <p className={cn('font-sans text-sm leading-relaxed', dest.community.startsWith('[') ? 'text-charcoal-muted/50 italic' : 'text-charcoal-muted')}>
@@ -221,14 +218,14 @@ export default function DestinationDetailPage({ params }: Props) {
             {/* Local food */}
             {dest.localFoodNearby && dest.localFoodNearby.length > 0 && (
               <div className="card-base p-6">
-                <h3 className="font-serif font-semibold text-charcoal text-base mb-4 flex items-center gap-2">
-                  <Utensils size={15} className="text-ocean-600" />
+                <h3 className="font-serif font-semibold text-charcoal text-base mb-4">
                   Kuliner di sekitar ini
                 </h3>
                 <ul className="space-y-2">
                   {dest.localFoodNearby.map((f, i) => (
-                    <li key={i} className="font-sans text-sm text-charcoal-muted flex items-center gap-2">
-                      <span className="text-base">🍽</span> {f}
+                    <li key={i} className="font-sans text-sm text-charcoal-muted flex items-center gap-2.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-ocean-400 flex-shrink-0" />
+                      {f}
                     </li>
                   ))}
                 </ul>
@@ -238,8 +235,8 @@ export default function DestinationDetailPage({ params }: Props) {
             {/* Sustainability */}
             {dest.sustainabilityNotes && (
               <div className="p-5 rounded-2xl bg-mangrove-50 border border-mangrove-200">
-                <h3 className="font-serif font-semibold text-mangrove-800 text-sm mb-2 flex items-center gap-2">
-                  <Leaf size={14} /> Catatan Lingkungan & Budaya
+                <h3 className="font-serif font-semibold text-mangrove-800 text-sm mb-2">
+                  Catatan Lingkungan & Budaya
                 </h3>
                 <p className="font-sans text-xs text-mangrove-700 leading-relaxed">
                   {dest.sustainabilityNotes}
