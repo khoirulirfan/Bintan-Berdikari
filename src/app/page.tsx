@@ -88,6 +88,9 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-gradient-to-r from-charcoal/30 to-transparent" />
         </div>
 
+        <Image src="/images/element/kapal bintan 8.png" alt="" width={460} height={460}
+          className="hidden lg:block absolute right-8 bottom-8 z-10 pointer-events-none" />
+
         <div className="relative z-10 container-editorial w-full">
           <div className="max-w-3xl">
             {/* Eyebrow */}
@@ -326,8 +329,10 @@ export default function HomePage() {
       </section>
 
       {/* ─── LOCAL FLAVOURS ────────────────────────────────────────────────── */}
-      <section className="section bg-sand-50" aria-labelledby="food-heading">
-        <div className="container-editorial">
+      <section className="section bg-sand-50 relative overflow-hidden" aria-labelledby="food-heading">
+        <Image src="/images/element/Group 607.png" alt="" width={260} height={223}
+          className="absolute -right-10 -top-4 w-40 md:w-64 h-auto pointer-events-none" />
+        <div className="container-editorial relative">
           <div className="flex items-end justify-between mb-10">
             <SectionHeading
               eyebrow="Rasa Bintan"
