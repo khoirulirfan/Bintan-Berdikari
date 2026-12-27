@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { Instagram, Mail } from 'lucide-react'
+import { isAktif } from '@/config/features'
 
 const EMAIL = 'kknugm.bintanberdikari@gmail.com'
 
@@ -88,7 +89,7 @@ export function Footer() {
               <div key={group}>
                 <h3 className="text-xl text-sand-300 mb-4">{group}</h3>
                 <ul className="space-y-2.5">
-                  {links.map((link) => (
+                  {links.filter((l) => isAktif(l.href)).map((link) => (
                     <li key={link.href}>
                       <Link href={link.href} className="text-sm text-white/75 hover:text-white">
                         {link.label}

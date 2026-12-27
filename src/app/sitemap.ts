@@ -4,6 +4,7 @@ import { stories } from '@/data/stories'
 import { people } from '@/data/people'
 import { foods } from '@/data/foods'
 import { itineraries } from '@/data/itineraries'
+import { isAktif } from '@/config/features'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://bintan-berdikari.vercel.app'
@@ -69,5 +70,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...peopleRoutes,
     ...foodRoutes,
     ...itineraryRoutes,
-  ]
+  ].filter((r) => isAktif(new URL(r.url).pathname))
 }

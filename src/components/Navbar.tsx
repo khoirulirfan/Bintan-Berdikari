@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation'
 import { Menu, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import './navbar.css'
+import { isAktif } from '@/config/features'
 
 const navLinks = [
   { label: 'Serambi Bintan', href: '/' },
@@ -18,7 +19,7 @@ const navLinks = [
   { label: 'Peta Negeri', href: '/map' },
   { label: 'Itinerari', href: '/itinerary' },
   { label: 'Jurnal KKN', href: '/jurnal-kkn' },
-]
+].filter((l) => isAktif(l.href))
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)

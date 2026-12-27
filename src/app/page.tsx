@@ -9,6 +9,7 @@ import { stories } from '@/data/stories'
 import { destinations } from '@/data/destinations'
 import { people } from '@/data/people'
 import { foods } from '@/data/foods'
+import { aktif } from '@/config/features'
 
 const categories = [
   {
@@ -103,7 +104,7 @@ export default function HomePage() {
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-up delay-300">
-              <Link
+              {aktif.jelajahi && (<Link
                 href="/explore"
                 id="cta-jelajahi"
                 className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full
@@ -112,8 +113,8 @@ export default function HomePage() {
               >
                 Jelajahi Bintan
                 <ArrowRight size={16} />
-              </Link>
-              <Link
+              </Link>)}
+              {aktif.cerita && (<Link
                 href="/stories"
                 id="cta-baca-cerita"
                 className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full
@@ -121,7 +122,7 @@ export default function HomePage() {
                            transition-all duration-200 hover:border-white hover:bg-white/10 hover:-translate-y-0.5"
               >
                 Baca Ceritanya
-              </Link>
+              </Link>)}
             </div>
           </div>
 
@@ -193,7 +194,7 @@ export default function HomePage() {
       </section>
 
       {/* ─── BEYOND THE RESORT ─────────────────────────────────────────────── */}
-      <section className="section bg-white" aria-labelledby="beyond-heading">
+      {aktif.jelajahi && (<section className="section bg-white" aria-labelledby="beyond-heading">
         <div className="container-editorial">
           <SectionHeading
             eyebrow="Beyond the Resort"
@@ -218,10 +219,10 @@ export default function HomePage() {
             ))}
           </div>
         </div>
-      </section>
+      </section>)}
 
       {/* ─── FEATURED STORIES ──────────────────────────────────────────────── */}
-      <section className="section bg-cream" aria-labelledby="stories-heading">
+      {aktif.cerita && (<section className="section bg-cream" aria-labelledby="stories-heading">
         <div className="container-editorial">
           <div className="flex items-end justify-between mb-10">
             <SectionHeading
@@ -246,7 +247,7 @@ export default function HomePage() {
             </Link>
           </div>
         </div>
-      </section>
+      </section>)}
 
       {/* ─── EXPLORE BINTAN (map preview) ──────────────────────────────────── */}
       <section className="section bg-ocean-950 text-white" aria-labelledby="map-heading">
@@ -326,7 +327,7 @@ export default function HomePage() {
       </section>
 
       {/* ─── LOCAL FLAVOURS ────────────────────────────────────────────────── */}
-      <section className="section bg-sand-50 relative overflow-hidden" aria-labelledby="food-heading">
+      {aktif.kuliner && (<section className="section bg-sand-50 relative overflow-hidden" aria-labelledby="food-heading">
         <Image src="/images/element/Group 607.png" alt="" width={260} height={223}
           className="absolute -right-10 -top-4 w-40 md:w-64 h-auto pointer-events-none" />
         <div className="container-editorial relative">
@@ -373,10 +374,10 @@ export default function HomePage() {
             ))}
           </div>
         </div>
-      </section>
+      </section>)}
 
       {/* ─── KKN JOURNAL ───────────────────────────────────────────────────── */}
-      <section className="section bg-cream" aria-labelledby="journal-heading">
+      {aktif.jurnal && (<section className="section bg-cream" aria-labelledby="journal-heading">
         <div className="container-editorial">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
@@ -424,7 +425,7 @@ export default function HomePage() {
             </div>
           </div>
         </div>
-      </section>
+      </section>)}
 
       {/* ─── RESPONSIBLE TRAVEL ─────────────────────────────────────────────── */}
       <section className="section bg-cream" aria-labelledby="responsible-heading">
@@ -451,7 +452,7 @@ export default function HomePage() {
       </section>
 
       {/* ─── FEATURED DESTINATIONS ─────────────────────────────────────────── */}
-      <section className="section bg-cream" aria-labelledby="dest-heading">
+      {aktif.jelajahi && (<section className="section bg-cream" aria-labelledby="dest-heading">
         <div className="container-editorial">
           <div className="flex items-end justify-between mb-10">
             <SectionHeading
@@ -468,7 +469,7 @@ export default function HomePage() {
             ))}
           </div>
         </div>
-      </section>
+      </section>)}
 
       {/* ─── CLOSING CTA ───────────────────────────────────────────────────── */}
       <section className="relative py-32 overflow-hidden" aria-label="Ajakan untuk menjelajahi">
@@ -493,12 +494,12 @@ export default function HomePage() {
             Mulailah perjalananmu mengenal Bintan melalui cerita-cerita yang mengalir dari pesisir ke pedalaman.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
-            <Link href="/explore" className="btn-primary px-8 py-4 text-base">
+            {aktif.jelajahi && (<Link href="/explore" className="btn-primary px-8 py-4 text-base">
               Mulai Menjelajahi <ArrowRight size={17} />
-            </Link>
-            <Link href="/stories" className="inline-flex items-center gap-2 px-8 py-4 rounded-full border-2 border-white/50 text-white font-sans font-semibold text-base hover:border-white hover:bg-white/10 transition-all duration-200">
+            </Link>)}
+            {aktif.cerita && (<Link href="/stories" className="inline-flex items-center gap-2 px-8 py-4 rounded-full border-2 border-white/50 text-white font-sans font-semibold text-base hover:border-white hover:bg-white/10 transition-all duration-200">
               Baca Cerita
-            </Link>
+            </Link>)}
           </div>
         </div>
       </section>
