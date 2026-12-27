@@ -3,34 +3,36 @@ import './globals.css'
 import { Navbar } from '@/components/Navbar'
 import { Footer } from '@/components/Footer'
 
+const title = 'Bintan Berdikari | KKN-PPM UGM Periode II 2027'
+const description =
+  'Bintan Berdikari merupakan program KKN-PPM UGM Periode II 2027 di Desa Malang Rapat dan Desa Teluk Bakau, Kabupaten Bintan. Berkolaborasi menghadirkan inovasi teknologi, pemberdayaan masyarakat, digitalisasi UMKM, dan pengembangan potensi lokal.'
+
 export const metadata: Metadata = {
-  metadataBase: new URL('https://bintanberdikari.id'),
+  metadataBase: new URL('https://bintan-berdikari.vercel.app'),
   title: {
-    default: 'Bintan Berdikari — KKN PPM UGM 2027',
+    default: title,
     template: '%s | Bintan Berdikari',
   },
-  description:
-    'Jelajahi Bintan melalui cerita, manusia, dan tempatnya. Platform digital storytelling dan penemuan lokal Kabupaten Bintan, Kepulauan Riau.',
+  description,
   keywords: [
-    'Bintan',
-    'Kepulauan Riau',
-    'wisata Bintan',
-    'budaya Melayu',
-    'kuliner Bintan',
-    'Pantai Trikora',
-    'Pulau Penyengat',
-    'KKN',
-    'destinasi lokal',
-    'ekowisata Bintan',
+    'KKN UGM 2027',
+    'KKN-PPM UGM Bintan',
+    'Bintan Berdikari',
+    'Desa Malang Rapat',
+    'Desa Teluk Bakau',
+    'Gunung Kijang',
+    'digitalisasi UMKM Bintan',
+    'potensi wisata Bintan',
+    'pemberdayaan masyarakat',
+    'inovasi teknologi desa',
   ],
   openGraph: {
     type: 'website',
     locale: 'id_ID',
-    url: 'https://bintanberdikari.id',
+    url: 'https://bintan-berdikari.vercel.app',
     siteName: 'Bintan Berdikari',
-    title: 'Bintan Berdikari — KKN PPM UGM 2027',
-    description:
-      'Jelajahi Bintan melalui cerita, manusia, dan tempatnya. Platform digital storytelling dan penemuan lokal Kabupaten Bintan, Kepulauan Riau.',
+    title,
+    description,
     images: [
       {
         url: '/og-image.jpg',
@@ -42,8 +44,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Bintan Berdikari — KKN PPM UGM 2027',
-    description: 'Jelajahi Bintan melalui cerita, manusia, dan tempatnya. Platform digital storytelling dan penemuan lokal Kabupaten Bintan, Kepulauan Riau.',
+    title,
+    description,
     images: ['/og-image.jpg'],
   },
   robots: {

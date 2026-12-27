@@ -1,4 +1,3 @@
-import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight, ChevronDown, MapPin } from 'lucide-react'
@@ -10,12 +9,6 @@ import { stories } from '@/data/stories'
 import { destinations } from '@/data/destinations'
 import { people } from '@/data/people'
 import { foods } from '@/data/foods'
-
-export const metadata: Metadata = {
-  title: 'Bintan Berdikari — KKN PPM UGM 2027',
-  description:
-    'Jelajahi Bintan melalui cerita, manusia, dan tempatnya. Platform digital storytelling dan penemuan lokal Kabupaten Bintan, Kepulauan Riau.',
-}
 
 const categories = [
   {
@@ -99,8 +92,8 @@ export default function HomePage() {
 
             {/* Headline */}
             <h1 className="font-serif font-bold text-white leading-[1.06] tracking-[-0.02em] mb-6 animate-fade-up delay-100"
-              style={{ fontSize: 'clamp(2.5rem, 6.5vw, 5.25rem)' }}>
-              Bintan, lebih dekat dari yang kamu bayangkan.
+              style={{ fontSize: 'clamp(2rem, 4.2vw, 3.5rem)' }}>
+              Menganyam Karya di Bumi Melayu, Menoreh Jejak Kenangan dalam Setiap Pengabdian.
             </h1>
 
             {/* Subheadline */}

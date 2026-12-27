@@ -8,11 +8,14 @@ import { cn } from '@/lib/utils'
 import './navbar.css'
 
 const navLinks = [
+  { label: 'Serambi Bintan', href: '/' },
   { label: 'Jelajahi', href: '/explore' },
   { label: 'Cerita', href: '/stories' },
-  { label: 'Manusia', href: '/people' },
+  { label: 'Awak Bintari', href: '/people' },
+  { label: 'Anyaman Karya', href: '/program' },
+  { label: 'Jejak Kenangan', href: '/galeri' },
   { label: 'Kuliner', href: '/food' },
-  { label: 'Peta', href: '/map' },
+  { label: 'Peta Negeri', href: '/map' },
   { label: 'Itinerari', href: '/itinerary' },
   { label: 'Jurnal KKN', href: '/jurnal-kkn' },
 ]
@@ -41,7 +44,7 @@ export function Navbar() {
 
   const item = (link: { label: string; href: string }, size: string) => (
     <Link key={link.href} href={link.href} aria-current={pathname === link.href ? 'page' : undefined}
-      className={cn('nav-item px-3 py-3 font-medium text-cream', size)}>
+      className={cn('nav-item px-2 py-3 font-medium text-cream', size)}>
       {link.label}
     </Link>
   )
@@ -58,23 +61,23 @@ export function Navbar() {
           <Link href="/" className="shrink-0" aria-label="Bintan Berdikari, beranda">
             <img src="/logo-bintan-berdikari.png" alt="Bintan Berdikari" width={169} height={60} className="h-[60px] w-auto" />
           </Link>
-          <nav className="hidden lg:flex items-center" aria-label="Navigasi utama">
-            {navLinks.map((l) => item(l, 'text-sm'))}
+          <nav className="hidden xl:flex items-center whitespace-nowrap" aria-label="Navigasi utama">
+            {navLinks.map((l) => item(l, 'text-[13px]'))}
           </nav>
-          <Link href="/about" className="hidden lg:inline-flex rounded-lg bg-sand-400 px-4 py-2 text-sm font-semibold text-ocean-950 hover:bg-sand-300">
-            Tentang
+          <Link href="/about" className="hidden xl:inline-flex whitespace-nowrap rounded-lg bg-sand-400 px-4 py-2 text-sm font-semibold text-ocean-950 hover:bg-sand-300">
+            Balai Cerita
           </Link>
-          <button onClick={() => setMobileOpen(!mobileOpen)} className="lg:hidden p-3 rounded-lg text-cream"
+          <button onClick={() => setMobileOpen(!mobileOpen)} className="xl:hidden p-3 rounded-lg text-cream"
             aria-label={mobileOpen ? 'Tutup menu' : 'Buka menu'} aria-expanded={mobileOpen} aria-controls="mobile-menu">
             {mobileOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
         </div>
       </header>
 
-      <div id="mobile-menu" className={cn('fixed inset-0 z-30 lg:hidden transition-all duration-300', mobileOpen ? 'visible opacity-100' : 'invisible opacity-0')}>
+      <div id="mobile-menu" className={cn('fixed inset-0 z-30 xl:hidden transition-all duration-300', mobileOpen ? 'visible opacity-100' : 'invisible opacity-0')}>
         <div className="absolute inset-0 bg-ocean-950/50" onClick={() => setMobileOpen(false)} />
         <nav className="absolute top-[72px] left-0 right-0 max-h-[calc(100svh-72px)] overflow-y-auto bg-ocean-900 p-4 flex flex-col" aria-label="Navigasi mobile">
-          {[...navLinks, { label: 'Tentang', href: '/about' }].map((l) => item(l, 'text-base'))}
+          {[...navLinks, { label: 'Balai Cerita', href: '/about' }].map((l) => item(l, 'text-base'))}
         </nav>
       </div>
     </>

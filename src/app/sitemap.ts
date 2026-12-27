@@ -6,7 +6,7 @@ import { foods } from '@/data/foods'
 import { itineraries } from '@/data/itineraries'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://bintanberdikari.id'
+  const baseUrl = 'https://bintan-berdikari.vercel.app'
 
   const staticRoutes = [
     '',
@@ -18,6 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/itinerary',
     '/jurnal-kkn',
     '/about',
+    '/program',
+    '/galeri',
   ].map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),

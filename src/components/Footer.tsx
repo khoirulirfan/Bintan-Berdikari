@@ -6,18 +6,20 @@ const EMAIL = 'kknugm.bintanberdikari@gmail.com'
 const footerLinks = {
   Jelajahi: [
     { label: 'Destinasi', href: '/explore' },
-    { label: 'Peta Interaktif', href: '/map' },
+    { label: 'Peta Negeri', href: '/map' },
     { label: 'Itinerari', href: '/itinerary' },
     { label: 'Kuliner Lokal', href: '/food' },
   ],
   Cerita: [
     { label: 'Semua Cerita', href: '/stories' },
-    { label: 'Manusia Bintan', href: '/people' },
+    { label: 'Awak Bintari', href: '/people' },
     { label: 'Jurnal KKN', href: '/jurnal-kkn' },
+    { label: 'Anyaman Karya', href: '/program' },
+    { label: 'Jejak Kenangan', href: '/galeri' },
   ],
-  Tentang: [
+  'Balai Cerita': [
     { label: 'Tentang Proyek', href: '/about' },
-    { label: 'Tim KKN', href: '/about#team' },
+    { label: 'Awak Bintari', href: '/about#team' },
     { label: 'Disclaimer', href: '/about#disclaimer' },
   ],
 }
@@ -64,7 +66,7 @@ export function Footer() {
             <p className="font-sans text-sm text-white/75 max-w-xs mb-6">
               Cerita, manusia, dan tempat dari Kabupaten Bintan, bagian dari program KKN-PPM UGM.
             </p>
-            <h3 className="text-xl text-sand-300 mb-3">Hubungi kami</h3>
+            <h3 className="text-xl text-sand-300 mb-3">Sapa Kami</h3>
             <a href={`mailto:${EMAIL}`} className="flex items-center gap-2 text-sm break-all hover:text-sand-300 mb-4">
               <Mail size={18} className="shrink-0" />
               {EMAIL}

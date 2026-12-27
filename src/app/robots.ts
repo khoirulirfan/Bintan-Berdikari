@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/'],
     },
-    sitemap: 'https://bintanberdikari.id/sitemap.xml',
+    sitemap: 'https://bintan-berdikari.vercel.app/sitemap.xml',
   }
 }
