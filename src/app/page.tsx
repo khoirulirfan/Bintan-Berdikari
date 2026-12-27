@@ -265,12 +265,13 @@ export default function HomePage() {
               Buka Peta
             </Link>
           </div>
-          <div className="bg-sand-100 p-3 shadow-lg">
+          <div className="bg-sand-100 p-2 shadow-lg max-w-3xl mx-auto">
             {/* Peta OpenStreetMap wilayah Bintan bagian timur */}
             <iframe
               title="Peta Pulau Bintan bagian timur"
               src="https://www.openstreetmap.org/export/embed.html?bbox=104.30%2C0.90%2C104.80%2C1.22&layer=mapnik"
-              className="block w-full h-[360px] md:h-[460px] border-0"
+              className="block w-full h-52 md:h-72 border-0 pointer-events-none"
+              tabIndex={-1}
               loading="lazy"
             />
           </div>

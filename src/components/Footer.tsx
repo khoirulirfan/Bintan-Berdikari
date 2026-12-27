@@ -57,18 +57,17 @@ export function Footer() {
         <div className="container-editorial pt-14 pb-10 grid gap-8 lg:grid-cols-2 lg:items-center">
           <div>
             <Link href="/" className="inline-block" aria-label="Bintan Berdikari, beranda">
-              <img src="/logo-bintan-berdikari.png" alt="Bintan Berdikari" className="h-28 w-auto" />
+              <img src="/logo-bintan-berdikari.png" alt="Bintan Berdikari" className="h-20 w-auto" />
             </Link>
-            <p className="mt-2 font-serif text-sm text-sand-300">Dari Bintan, dengan cerita.</p>
           </div>
           <div className="text-sm text-white/80 max-w-xl">
-            <p>
+            <p className="text-white/85">
               Merangkai cerita, mengenal manusia, dan menelusuri kehidupan di Kabupaten Bintan. Sebuah perjalanan
               pengabdian, pembelajaran, dan kolaborasi bersama masyarakat melalui KKN-PPM Universitas Gadjah Mada.
             </p>
             <div className="mt-4 flex gap-2">
               <MapPin size={18} className="shrink-0 text-sand-300" />
-              <p>
+              <p className="text-white/85">
                 <span className="block font-semibold text-white">KKN-PPM UGM Periode II 2027</span>
                 Desa Malang Rapat &amp; Desa Teluk Bakau, Kabupaten Bintan, Kepulauan Riau.
               </p>
@@ -83,9 +82,9 @@ export function Footer() {
             <p className="text-sm text-white/75 mb-4 max-w-xs">
               Mari terhubung dan menjadi bagian dari cerita Bintan Berdikari.
             </p>
-            <ul className="space-y-3">
+            <ul className="flex flex-wrap gap-x-5 gap-y-3">
               {contacts.map((c) => (
-                <li key={c.href}>
+                <li key={c.href} className={c.name ? '' : 'w-full'}>
                   <a href={c.href} aria-label={c.name ? `${c.name} ${c.label}` : undefined}
                     {...(c.name && { target: '_blank', rel: 'noopener noreferrer' })}
                     className="flex items-center gap-3 text-sm break-all hover:text-sand-300">
