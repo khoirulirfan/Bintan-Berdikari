@@ -10,6 +10,7 @@ import { destinations } from '@/data/destinations'
 import { people } from '@/data/people'
 import { foods } from '@/data/foods'
 import { aktif } from '@/config/features'
+import { Pembatas } from '@/components/Pembatas'
 
 const categories = [
   {
@@ -250,7 +251,8 @@ export default function HomePage() {
       </section>)}
 
       {/* ─── EXPLORE BINTAN (map preview) ──────────────────────────────────── */}
-      <section className="section bg-cream" aria-labelledby="map-heading">
+      <Pembatas jenis="ombak" />
+      <section className="section pola-sisik" aria-labelledby="map-heading">
         <div className="container-editorial">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
             <div>
@@ -260,7 +262,7 @@ export default function HomePage() {
               </p>
             </div>
             <Link href="/map" className="btn-primary self-start md:self-auto">
-              Buka Peta <MapPin size={15} />
+              Buka Peta
             </Link>
           </div>
           <div className="bg-sand-100 p-3 shadow-lg">
@@ -276,7 +278,8 @@ export default function HomePage() {
       </section>
 
       {/* ─── MEET THE PEOPLE ───────────────────────────────────────────────── */}
-      <section className="section bg-white" aria-labelledby="people-heading">
+      <Pembatas jenis="lengkung" />
+      <section className="section pola-titik" aria-labelledby="people-heading">
         <div className="container-editorial">
           <div className="flex items-end justify-between mb-10">
             <SectionHeading
@@ -403,7 +406,8 @@ export default function HomePage() {
       </section>)}
 
       {/* ─── RESPONSIBLE TRAVEL ─────────────────────────────────────────────── */}
-      <section className="section bg-cream" aria-labelledby="responsible-heading">
+      <Pembatas jenis="tangga" />
+      <section className="section pola-ketupat" aria-labelledby="responsible-heading">
         <div className="container-editorial grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <h2 id="responsible-heading" className="heading-section plate mb-6">Jaga Bintan, untuk semua</h2>
@@ -447,7 +451,7 @@ export default function HomePage() {
       </section>)}
 
       {/* ─── CLOSING CTA ───────────────────────────────────────────────────── */}
-      <section className="relative py-32 overflow-hidden" aria-label="Ajakan untuk menjelajahi">
+      {aktif.ajakan && (<section className="relative py-32 overflow-hidden" aria-label="Ajakan untuk menjelajahi">
         <div className="absolute inset-0 z-0">
           <Image
             src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=2000&q=80"
@@ -477,7 +481,7 @@ export default function HomePage() {
             </Link>)}
           </div>
         </div>
-      </section>
+      </section>)}
     </div>
   )
 }

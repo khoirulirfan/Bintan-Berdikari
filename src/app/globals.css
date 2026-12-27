@@ -255,6 +255,11 @@
   to   { clip-path: inset(0 0% 0 0); }
 }
 
+/* Pola latar berbeda tiap section */
+.pola-titik { background: #F5EFC4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Ccircle cx='11' cy='11' r='1.6' fill='%23d8c875'/%3E%3C/svg%3E"); }
+.pola-sisik { background: #E6F2F0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20' fill='none' stroke='%23c2ded9'%3E%3Cpath d='M0 20a20 20 0 0 1 40 0M-20 10a20 20 0 0 1 40 0M20 10a20 20 0 0 1 40 0'/%3E%3C/svg%3E"); }
+.pola-ketupat { background: #FCF3E3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' fill='none' stroke='%23efd9ae'%3E%3Cpath d='M18 4l14 14-14 14L4 18z'/%3E%3C/svg%3E"); }
+
 /* Gelombang footer dan barisan foto berjalan */
 .wave { animation: drift linear infinite; }
 .marquee { overflow: hidden; }

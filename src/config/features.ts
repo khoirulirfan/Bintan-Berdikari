@@ -5,6 +5,7 @@ export const aktif = {
   kuliner: false,
   itinerari: false,
   jurnal: false,
+  ajakan: false, // foto besar berisi kalimat ajakan di akhir beranda
 }
 
 const rute: Record<string, keyof typeof aktif> = {
