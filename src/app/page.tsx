@@ -250,52 +250,27 @@ export default function HomePage() {
       </section>)}
 
       {/* ─── EXPLORE BINTAN (map preview) ──────────────────────────────────── */}
-      <section className="section bg-ocean-950 text-white" aria-labelledby="map-heading">
+      <section className="section bg-cream" aria-labelledby="map-heading">
         <div className="container-editorial">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
             <div>
-              <p className="font-sans text-xs font-semibold tracking-[0.25em] uppercase text-ocean-400 mb-4">
-                Peta Interaktif
+              <h2 id="map-heading" className="heading-section plate mb-5">Peta Negeri</h2>
+              <p className="text-lg max-w-xl">
+                Desa Malang Rapat dan Desa Teluk Bakau berada di Kecamatan Gunung Kijang, pesisir timur Pulau Bintan.
               </p>
-              <h2 id="map-heading" className="font-serif font-bold text-white leading-tight mb-6"
-                style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)' }}>
-                Jelajahi Bintan dari satu peta
-              </h2>
-              <p className="font-sans text-white/70 leading-relaxed mb-8 text-base">
-                Temukan pantai, desa, situs budaya, warung kuliner, dan tempat-tempat tersembunyi di seluruh penjuru Bintan — semua dalam satu peta interaktif.
-              </p>
-              <div className="space-y-3 mb-8">
-                {['Pantai & Alam', 'Desa & Komunitas', 'Kuliner Lokal', 'Warisan Budaya', 'UMKM & Ekowisata'].map((item) => (
-                  <div key={item} className="flex items-center gap-3 text-white/80 font-sans text-sm">
-                    <div className="w-2 h-2 rounded-full bg-ocean-400 flex-shrink-0" />
-                    {item}
-                  </div>
-                ))}
-              </div>
-              <Link href="/map" className="btn-primary bg-ocean-500 hover:bg-ocean-400">
-                Buka Peta <MapPin size={15} />
-              </Link>
             </div>
-
-            {/* Map preview mockup */}
-            <div className="relative rounded-2xl overflow-hidden" style={{ aspectRatio: '4/3' }}>
-              <Image
-                src="https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?w=1000&q=80"
-                alt="Peta wilayah Bintan dan Kepulauan Riau"
-                fill className="object-cover opacity-70"
-                sizes="(max-width: 768px) 100vw, 50vw"
-              />
-              <div className="absolute inset-0 bg-gradient-to-br from-ocean-900/60 to-transparent" />
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="text-center">
-                  <div className="w-16 h-16 rounded-full bg-white/10 backdrop-blur-sm border border-white/20
-                                  flex items-center justify-center mx-auto mb-3">
-                    <MapPin size={28} className="text-white" />
-                  </div>
-                  <p className="text-white font-sans text-sm">Buka peta interaktif</p>
-                </div>
-              </div>
-            </div>
+            <Link href="/map" className="btn-primary self-start md:self-auto">
+              Buka Peta <MapPin size={15} />
+            </Link>
+          </div>
+          <div className="bg-sand-100 p-3 shadow-lg">
+            {/* Peta OpenStreetMap wilayah Bintan bagian timur */}
+            <iframe
+              title="Peta Pulau Bintan bagian timur"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=104.30%2C0.90%2C104.80%2C1.22&layer=mapnik"
+              className="block w-full h-[360px] md:h-[460px] border-0"
+              loading="lazy"
+            />
           </div>
         </div>
       </section>
